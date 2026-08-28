@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use VesselProof, please cite the software and the source dataset where applicable."
+title: "VesselProof — Reproducibility of 3D Vascular Measurements"
+type: software
+authors:
+  - name: VesselProof contributors
+version: 0.2.0
+date-released: 2026-08-27
+license: MIT
+references:
+  - type: dataset
+    title: "AortaSeg-60"
+    doi: 10.5281/zenodo.18147026
+  - type: article
+    authors:
+      - family-names: El Rahal
+        given-names: D.
+      - family-names: Rotzinger
+        given-names: D. C.
+      - family-names: Fahrni
+        given-names: G.
+    title: "AortaSeg-60: an open real-world CT-angiography dataset of the aorta with automated segmentation masks and pathological variability"
+    journal: GigaByte
+    year: 2026
+    doi: 10.46471/gigabyte.183
