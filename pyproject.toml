@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vesselproof"
+version = "0.2.0"
+description = "Physical-space reproducibility research for 3D vascular measurements"
+readme = "README.md"
+requires-python = ">=3.8,<3.12"
+license = {text = "MIT"}
+authors = [{name = "VesselProof contributors"}]
+dependencies = [
+  "numpy>=1.20,<2.0",
+  "scipy>=1.8,<1.12",
+  "scikit-image>=0.20,<0.22",
+  "networkx>=2.8,<3.2",
+  "matplotlib>=3.5,<3.8",
+  "nibabel>=5.0,<5.3",
+  "pydicom>=2.4,<3.0",
+  "PyYAML>=5.4,<7.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7,<9"]
+
+[project.scripts]
+vesselproof = "vesselproof.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

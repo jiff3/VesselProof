@@ -1,0 +1,5 @@
+# Optional full-cohort run. Use an external data root and ensure sufficient
+# compute time; all other conservative CPU defaults come from AortaSegCohortConfig.
+aortaseg_cohort:
+  dataset_root: data/aortaseg-60
+  max_cases: null

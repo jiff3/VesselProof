@@ -1,0 +1,7 @@
+reformat:
+  in_plane_spacing_mm: 0.5
+  field_of_view_mm: 20.0
+  output_dimensions_vu: null
+  image_interpolation_order: 1
+  mask_interpolation_order: 0
+  curved_reformation_width_mm: 20.0

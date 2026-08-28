@@ -1,0 +1,12 @@
+# Reuse this configuration for a NIfTI image/mask and saved centreline metrics.
+perturbation_experiment:
+  centerline_fractions: [0.25, 0.5, 0.75]
+  plane_angle_degrees: [2.0, 5.0, 10.0, 15.0]
+  centerline_position_offsets_mm: [1.0, 2.0, 3.0]
+  segmentation_offsets_mm: [-2.0, -1.0, 0.0, 1.0, 2.0]
+  through_plane_mm: [1.0, 2.0, 3.0, 5.0]
+  image_interpolation_methods: [linear, bspline]
+  in_plane_spacing_mm: 0.4
+  field_of_view_mm: 26.0
+  seed: 20260827
+  replicate: 0

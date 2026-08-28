@@ -1,0 +1,9 @@
+obliquity_experiment:
+  angles_deg: [0.0, 15.0, 30.0, 45.0, 60.0]
+  diameters_mm: [5.0, 9.0]
+  spacings_zyx_mm:
+    - [0.75, 0.75, 0.75]
+    - [1.2, 0.8, 1.0]
+  dimensions_zyx: [72, 72, 72]
+  vessel_length_mm: 36.0
+  in_plane_spacing_mm: 0.25

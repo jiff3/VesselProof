@@ -1,0 +1,15 @@
+# Physical-millimetre settings for the classical vessel geometry pipeline.
+vessel_pipeline:
+  min_component_volume_mm3: 10.0
+  keep_largest_component: true
+  fill_holes: false
+  closing_radius_mm: 0.0
+  bounding_box_padding_mm: 3.0
+  skeleton_spur_length_mm: 3.0
+  centerline_resample_mm: 1.0
+  spline_smoothing_mm: 0.25
+  # null selects the finest acquired spacing; set e.g. 0.5 for narrow tapering anatomy.
+  skeleton_isotropic_spacing_mm: null
+  mesh_format: ply
+  figure_face_limit: 12000
+  render_figure: true

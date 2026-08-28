@@ -1,0 +1,51 @@
+# Dimensions and spacing are [z, y, x]. Ground-truth physical coordinates are [x, y, z] mm.
+phantoms:
+  - name: straight
+    phantom_type: straight_cylinder
+    dimensions_zyx: [64, 64, 64]
+    spacing_zyx_mm: [1.0, 1.0, 1.0]
+    diameter_mm: 10.0
+    seed: 11
+  - name: tilted
+    phantom_type: tilted_cylinder
+    dimensions_zyx: [80, 80, 80]
+    spacing_zyx_mm: [0.8, 0.8, 0.8]
+    diameter_mm: 8.0
+    angle_deg: 30.0
+    seed: 12
+  - name: elliptical
+    phantom_type: elliptical_tube
+    dimensions_zyx: [64, 64, 64]
+    spacing_zyx_mm: [1.0, 1.0, 1.0]
+    diameter_mm: 12.0
+    ellipse_ratio: 0.6
+    seed: 13
+  - name: tapering
+    phantom_type: tapering_tube
+    dimensions_zyx: [80, 64, 64]
+    spacing_zyx_mm: [0.8, 1.0, 1.0]
+    diameter_mm: 12.0
+    taper_ratio: 0.5
+    seed: 14
+  - name: curved
+    phantom_type: curved_tube
+    dimensions_zyx: [80, 80, 80]
+    spacing_zyx_mm: [0.8, 0.8, 0.8]
+    diameter_mm: 8.0
+    curvature_amplitude_mm: 8.0
+    seed: 15
+  - name: tortuous
+    phantom_type: tortuous_tube
+    dimensions_zyx: [96, 96, 96]
+    spacing_zyx_mm: [0.7, 0.7, 0.7]
+    diameter_mm: 7.0
+    tortuosity_amplitude_mm: 5.0
+    tortuosity_cycles: 2.0
+    seed: 16
+  - name: bulge
+    phantom_type: focal_bulge
+    dimensions_zyx: [80, 80, 80]
+    spacing_zyx_mm: [0.8, 0.8, 0.8]
+    diameter_mm: 8.0
+    bulge_ratio: 1.7
+    seed: 17

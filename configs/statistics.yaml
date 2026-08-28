@@ -1,0 +1,10 @@
+statistics:
+  synthetic_perturbations_csv: results/synthetic_sensitivity_experiment/perturbation_measurements.csv
+  synthetic_obliquity_csv: results/obliquity_experiment/obliquity_measurements.csv
+  synthetic_obliquity_summary_json: results/obliquity_experiment/obliquity_summary.json
+  real_cohort_dir: results/aortaseg60_cohort
+  output_dir: results
+  report_path: docs/report.md
+  bootstrap_replicates: 2000
+  confidence_level: 0.95
+  seed: 20260827

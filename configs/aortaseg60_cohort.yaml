@@ -1,0 +1,39 @@
+# A practical CPU-only public-data cohort. The default processes at most 30
+# geometry-valid studies; set max_cases: null in a copied config for all usable studies.
+aortaseg_cohort:
+  # Prefer an external drive through ${VESSELPROOF_AORTASEG_ROOT}; otherwise
+  # place manually downloaded, extracted archives below data/aortaseg-60.
+  dataset_root: data/aortaseg-60
+  max_cases: 30
+  min_mask_volume_mm3: 1000.0
+  central_centerline_fractions: [0.2, 0.5, 0.8]
+  cross_section_spacing_mm: 0.6
+  cross_section_fov_mm: 80.0
+
+  vessel_pipeline:
+    min_component_volume_mm3: 1000.0
+    keep_largest_component: true
+    fill_holes: false
+    closing_radius_mm: 0.0
+    bounding_box_padding_mm: 8.0
+    skeleton_spur_length_mm: 8.0
+    centerline_resample_mm: 2.0
+    spline_smoothing_mm: 1.0
+    mesh_format: ply
+    figure_face_limit: 15000
+    render_figure: true
+    export_mesh: false
+    save_cropped_volumes: false
+
+  # Deliberately selected rather than a maximal grid: 66 measurements/case.
+  perturbation:
+    centerline_fractions: [0.2, 0.5, 0.8]
+    plane_angle_degrees: [5.0, 10.0]
+    centerline_position_offsets_mm: [1.0, 2.0]
+    segmentation_offsets_mm: [-1.0, 0.0, 1.0]
+    through_plane_mm: [1.0, 3.0, 5.0]
+    image_interpolation_methods: [linear]
+    in_plane_spacing_mm: 0.6
+    field_of_view_mm: 80.0
+    seed: 20260827
+    replicate: 0
