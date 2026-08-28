@@ -1,0 +1,2 @@
+n_cases,bias_mm,bias_ci_low_mm,bias_ci_high_mm,difference_sd_mm,lower_limit_mm,upper_limit_mm,repeatability_coefficient_mm,interpretation
+21,0.6718204230173825,0.25249173234926264,1.1728140138459968,1.0777465406548696,-1.440562796666162,2.784203642700927,2.1123832196835446,case-level paired axial minus orthogonal diameter; repeated centreline locations were averaged within case

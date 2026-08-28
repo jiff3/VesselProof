@@ -1,0 +1,3 @@
+population,cases,measurement_rows,status,reason
+synthetic,21,2268,available,
+real_cta,0,0,not_available,DATASET_ROOT_MISSING: data\aortaseg-60

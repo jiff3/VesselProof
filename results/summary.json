@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "config": {
+    "synthetic_perturbations_csv": "results/synthetic_sensitivity_experiment/perturbation_measurements.csv",
+    "synthetic_obliquity_csv": "results/obliquity_experiment/obliquity_measurements.csv",
+    "synthetic_obliquity_summary_json": "results/obliquity_experiment/obliquity_summary.json",
+    "real_cohort_dir": "results/aortaseg60_cohort",
+    "output_dir": "results",
+    "report_path": "docs/report.md",
+    "bootstrap_replicates": 2000,
+    "confidence_level": 0.95,
+    "seed": 20260827
+  },
+  "inputs": {
+    "synthetic_perturbation_rows": 2268,
+    "synthetic_obliquity_rows": 20,
+    "real_cta_perturbation_rows": 0
+  },
+  "synthetic": {
+    "effect_summary": [
+      {
+        "population": "synthetic",
+        "perturbation_type": "measurement_plane",
+        "diameter_n_cases": 21,
+        "diameter_mean": 8.903048613617832,
+        "diameter_median": 0.601815713499378,
+        "diameter_ci_low": 3.2510978737052185,
+        "diameter_ci_high": 15.452130898570998,
+        "area_n_cases": 21,
+        "area_mean": 20.567756955137746,
+        "area_median": 1.2048192771084372,
+        "area_ci_low": 7.663140769638752,
+        "area_ci_high": 34.90189683565091
+      },
+      {
+        "population": "synthetic",
+        "perturbation_type": "plane_angle_error",
+        "diameter_n_cases": 21,
+        "diameter_mean": 2.5661870459940057,
+        "diameter_median": 2.2816623913517677,
+        "diameter_ci_low": 2.0133714100657047,
+        "diameter_ci_high": 3.1804065605265452,
+        "area_n_cases": 21,
+        "area_mean": 5.2495292192406975,
+        "area_median": 4.615384615384605,
+        "area_ci_low": 4.126549593930299,
+        "area_ci_high": 6.554982019164808
+      },
+      {
+        "population": "synthetic",
+        "perturbation_type": "centerline_position_error",
+        "diameter_n_cases": 21,
+        "diameter_mean": 1.2591640644384292,
+        "diameter_median": 0.7752857985325206,
+        "diameter_ci_low": 0.6455149061037171,
+        "diameter_ci_high": 1.9830615033753975,
+        "area_n_cases": 21,
+        "area_mean": 2.50626797607595,
+        "area_median": 1.5598290598290603,
+        "area_ci_low": 1.324798677107463,
+        "area_ci_high": 3.8765783787268737
+      },
+      {
+        "population": "synthetic",
+        "perturbation_type": "segmentation_boundary_offset",
+        "diameter_n_cases": 21,
+        "diameter_mean": 24.82809525557379,
+        "diameter_median": 25.22099461225075,
+        "diameter_ci_low": 22.483778597236043,
+        "diameter_ci_high": 27.112895546237933,
+        "area_n_cases": 21,
+        "area_mean": 50.486039651178714,
+        "area_median": 50.0,
+        "area_ci_low": 45.248225408264695,
+        "area_ci_high": 55.47499726299733
+      },
+      {
+        "population": "synthetic",
+        "perturbation_type": "through_plane_resolution",
+        "diameter_n_cases": 21,
+        "diameter_mean": 0.03921277137632613,
+        "diameter_median": 0.0,
+        "diameter_ci_low": 0.0,
+        "diameter_ci_high": 0.1013541931244892,
+        "area_n_cases": 21,
+        "area_mean": 0.07779673789962267,
+        "area_median": 0.0,
+        "area_ci_low": 0.0,
+        "area_ci_high": 0.18453710913874338
+      }
+    ],
+    "axial_orthogonal_bland_altman": {
+      "n_cases": 21,
+      "bias_mm": 0.6718204230173825,
+      "bias_ci_low_mm": 0.25249173234926264,
+      "bias_ci_high_mm": 1.1728140138459968,
+      "difference_sd_mm": 1.0777465406548696,
+      "lower_limit_mm": -1.440562796666162,
+      "upper_limit_mm": 2.784203642700927,
+      "repeatability_coefficient_mm": 2.1123832196835446,
+      "interpretation": "case-level paired axial minus orthogonal diameter; repeated centreline locations were averaged within case"
+    },
+    "obliquity": {
+      "available": true,
+      "orientation": {
+        "available": true,
+        "n_synthetic_cases": 4,
+        "mean_case_slope_percent_per_degree": 0.6517875476685815,
+        "slope_ci_low": 0.6290442685106954,
+        "slope_ci_high": 0.6823741654712301,
+        "median_case_spearman_rho": 0.9999999999999999
+      },
+      "figure": "results\\figures\\synthetic_ground_truth_and_orientation.png"
+    },
+    "sensitivity_levels": [
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "plane_angle_error",
+        "magnitude": 2.0,
+        "unit": "degrees",
+        "n_cases": 21,
+        "mean": 2.0300049458877574,
+        "median": 1.9736979433967443,
+        "ci_low": 1.6062651821028044,
+        "ci_high": 2.478412920148842
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "plane_angle_error",
+        "magnitude": 5.0,
+        "unit": "degrees",
+        "n_cases": 21,
+        "mean": 2.1272716161367553,
+        "median": 1.9736979433967443,
+        "ci_low": 1.7116971691344682,
+        "ci_high": 2.5786655229914306
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "plane_angle_error",
+        "magnitude": 10.0,
+        "unit": "degrees",
+        "n_cases": 21,
+        "mean": 2.7270473637370802,
+        "median": 2.2816623913517673,
+        "ci_low": 2.0705077559689387,
+        "ci_high": 3.623710385225934
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "plane_angle_error",
+        "magnitude": 15.0,
+        "unit": "degrees",
+        "n_cases": 21,
+        "mean": 3.3804242582144313,
+        "median": 2.6594058348969853,
+        "ci_low": 2.3737862649769887,
+        "ci_high": 4.804873372491347
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "centerline_position_error",
+        "magnitude": 1.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 1.1086171489013847,
+        "median": 0.7580307553275674,
+        "ci_low": 0.6377356179651146,
+        "ci_high": 1.6113919482051533
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "centerline_position_error",
+        "magnitude": 2.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 1.1716743995319814,
+        "median": 0.9581769578363696,
+        "ci_low": 0.6343717360794362,
+        "ci_high": 1.8019756143511105
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "centerline_position_error",
+        "magnitude": 3.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 1.4972006448819215,
+        "median": 0.7937070390563058,
+        "ci_low": 0.6448641654960948,
+        "ci_high": 2.5191105838477035
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "segmentation_boundary_offset",
+        "magnitude": -2.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 43.332152451531044,
+        "median": 45.90738924019985,
+        "ci_low": 39.14224746182403,
+        "ci_high": 46.88726966476804
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "segmentation_boundary_offset",
+        "magnitude": -1.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 14.272962091080585,
+        "median": 17.859949161159953,
+        "ci_low": 10.089854333309708,
+        "ci_high": 18.223351498910624
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "segmentation_boundary_offset",
+        "magnitude": 0.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 0.0,
+        "median": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "segmentation_boundary_offset",
+        "magnitude": 1.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 20.686805288037508,
+        "median": 19.333404848679894,
+        "ci_low": 18.43331490719591,
+        "ci_high": 23.445460157191224
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "segmentation_boundary_offset",
+        "magnitude": 2.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 45.8485564472198,
+        "median": 44.36495102078867,
+        "ci_low": 41.923828098264686,
+        "ci_high": 50.40760151919008
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "through_plane_resolution",
+        "magnitude": 1.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 0.0,
+        "median": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "through_plane_resolution",
+        "magnitude": 2.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 0.0,
+        "median": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "through_plane_resolution",
+        "magnitude": 3.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 0.0,
+        "median": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      {
+        "analysis_population": "synthetic",
+        "perturbation_type": "through_plane_resolution",
+        "magnitude": 5.0,
+        "unit": "mm",
+        "n_cases": 21,
+        "mean": 0.15685108550530452,
+        "median": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.40094088419879836
+      }
+    ],
+    "geometry_associations": [
+      {
+        "analysis_population": "synthetic",
+        "feature": "local curvature",
+        "n_cases": 21,
+        "spearman_rho": 0.5690654133369597,
+        "p_value": 0.007096444687232642,
+        "status": "computed_at_case_level"
+      },
+      {
+        "analysis_population": "synthetic",
+        "feature": "vessel diameter",
+        "n_cases": 21,
+        "spearman_rho": -0.7788805779556108,
+        "p_value": 3.1852880859193135e-05,
+        "status": "computed_at_case_level"
+      },
+      {
+        "analysis_population": "synthetic",
+        "feature": "configured tortuosity amplitude",
+        "n_cases": 5,
+        "spearman_rho": 0.8999999999999998,
+        "p_value": 0.03738607346849874,
+        "status": "computed_at_case_level"
+      },
+      {
+        "analysis_population": "synthetic",
+        "feature": "eccentricity",
+        "n_cases": 0,
+        "spearman_rho": "",
+        "p_value": "",
+        "status": "not_available_in_perturbation_output"
+      }
+    ],
+    "geometry_eccentricity_available": false
+  },
+  "real_cta": {
+    "status": {
+      "manifest_cases": 1,
+      "processed_cases": 0,
+      "perturbation_rows": 0,
+      "availability": "not_available",
+      "reason": "DATASET_ROOT_MISSING: data\\aortaseg-60"
+    },
+    "effect_summary": [],
+    "axial_orthogonal_bland_altman": null
+  },
+  "outputs": {
+    "cohort_summary_csv": "results\\cohort_summary.csv",
+    "tables_dir": "results\\tables",
+    "figures_dir": "results\\figures",
+    "bland_altman_figure": "results\\figures\\synthetic_axial_orthogonal_bland_altman.png",
+    "report": "docs/report.md"
+  }
+}

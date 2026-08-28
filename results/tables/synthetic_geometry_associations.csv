@@ -1,0 +1,5 @@
+analysis_population,feature,n_cases,spearman_rho,p_value,status
+synthetic,local curvature,21,0.5690654133369597,0.007096444687232642,computed_at_case_level
+synthetic,vessel diameter,21,-0.7788805779556108,3.1852880859193135e-05,computed_at_case_level
+synthetic,configured tortuosity amplitude,5,0.8999999999999998,0.03738607346849874,computed_at_case_level
+synthetic,eccentricity,0,,,not_available_in_perturbation_output
